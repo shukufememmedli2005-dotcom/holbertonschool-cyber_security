@@ -8,7 +8,7 @@ this repo.
 - [Windows Privilege Escalation via Unattended-Install Files](windows-privesc-unattend.md)
 - [Fast Incident Response: Finding the Attacker in Web Logs](web-log-incident-response.md)
 - [SQL & NoSQL Injection (without sqlmap)](sql-nosql-injection.md)
-- [Active Directory — BloodHound Attack Path](bloodhound-attack-path.md) _(in progress)_
+- [Active Directory Attack Paths with BloodHound](bloodhound-attack-path.md)
 
 See [`TEMPLATE.md`](TEMPLATE.md) for the structure I use.
 
