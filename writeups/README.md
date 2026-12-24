@@ -1,17 +1,16 @@
 # Write-ups
 
-Short, reproducible accounts of how each flag/lab was solved — the method, not
-just the answer. This is what turns a folder of flag files into something a
-recruiter or teammate can actually read.
+Short, reproducible accounts of how I approached each lab — the method and the
+reasoning, not just the flag. Each one is grounded in the code and payloads in
+this repo.
 
 ## Index
-- _BloodHound attack path_ — `bloodhound-attack-path.md` _(template)_
-- _(add more as you write them)_
+- [Windows Privilege Escalation via Unattended-Install Files](windows-privesc-unattend.md)
+- [Fast Incident Response: Finding the Attacker in Web Logs](web-log-incident-response.md)
+- [SQL & NoSQL Injection (without sqlmap)](sql-nosql-injection.md)
+- [Active Directory — BloodHound Attack Path](bloodhound-attack-path.md) _(in progress)_
 
-## How to write one
-Use `TEMPLATE.md`. Keep each write-up focused on one lab. Good ones show both
-**how you attacked** and **how you would defend**, which is what employers care
-about.
+See [`TEMPLATE.md`](TEMPLATE.md) for the structure I use.
 
-> Redact real flag values and any lab IP/hostname before publishing, and check
-> Holberton's policy on sharing solutions first.
+> All work was done in authorised lab environments. Real flag values, lab IPs
+> and hostnames are redacted before publishing.
